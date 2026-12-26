@@ -1,0 +1,32 @@
+# Bootable images
+*.iso
+*.img
+*.wim
+*.vhd
+*.vhdx
+
+# Archives
+*.zip
+*.7z
+*.tar.gz
+*.tar.zst
+
+# Local deployment and private data
+/logs/
+/transfer/
+/drivers/
+/boot/
+/toolkit/
+/documentation/machines/
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+*.kdbx
+
+# Temporary files
+*.tmp
+*.swp
+*~
