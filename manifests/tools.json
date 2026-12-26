@@ -31,6 +31,62 @@
         "filesystem_detection": "pass",
         "recovery_operations": "pending"
       }
+    },
+    {
+      "id": "archlinux",
+      "name": "Arch Linux",
+      "category": "linux",
+      "type": "iso",
+      "version": "2026.12.01",
+      "architecture": "x86_64",
+      "filename": "archlinux-2026.12.01-x86_64.iso",
+      "destination": "boot/linux/",
+      "source": {
+        "upstream": "https://archlinux.org/",
+        "download_url": null,
+        "license": null
+      },
+      "integrity": {
+        "algorithm": "sha256",
+        "checksum": "f8afaefe7db7f33017f6b510526f565867b4482977c68e8b2d3b6471f274f468",
+        "checksum_origin": "official",
+        "checksum_url": "https://archlinux.org/releng/releases/2026.12.01/",
+        "authenticity_verified": false
+      },
+      "validation": {
+        "copy_integrity": "pass",
+        "uefi_boot": "pending",
+        "secure_boot_without_enrollment": "pending",
+        "recovery_operations": "pending"
+      }
+    },
+    {
+      "id": "systemrescue",
+      "name": "SystemRescue",
+      "category": "rescue",
+      "type": "iso",
+      "version": "13.04",
+      "architecture": "x86_64",
+      "filename": "systemrescue-13.04-amd64.iso",
+      "destination": "boot/rescue/",
+      "source": {
+        "upstream": "https://www.system-rescue.org/",
+        "download_url": null,
+        "license": null
+      },
+      "integrity": {
+        "algorithm": "sha256",
+        "checksum": "0bceef177de6a39b7088a2625ab9100b953470d02948a03fe81f5ee9dba68938",
+        "checksum_origin": "official",
+        "checksum_url": "https://www.system-rescue.org/releases/13.04/systemrescue-13.04-amd64.iso.sha256",
+        "authenticity_verified": false
+      },
+      "validation": {
+        "copy_integrity": "pass",
+        "uefi_boot": "pending",
+        "secure_boot_without_enrollment": "pending",
+        "recovery_operations": "pending"
+      }
     }
   ]
 }
