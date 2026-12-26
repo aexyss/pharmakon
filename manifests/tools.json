@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "tools": [
+    {
+      "id": "cachyryoku",
+      "name": "CachyRyoku",
+      "category": "linux",
+      "type": "iso",
+      "version": "2026.12.24-r94-5c8db9c-v2.1.0",
+      "architecture": "x86_64",
+      "filename": "ryoku-2026.12.24-r94-5c8db9c-x86_64-v2.1.0-cachyos.iso",
+      "destination": "boot/linux/",
+      "source": {
+        "upstream": "https://github.com/Ryoku-dev/ryoku",
+        "download_url": null,
+        "license": null
+      },
+      "integrity": {
+        "algorithm": "sha256",
+        "checksum": "cdcfe7e592848d7c00b6f39854953ffdee0f2380ddded4d502b3516f8031c0bf",
+        "checksum_origin": "local",
+        "authenticity_verified": false
+      },
+      "validation": {
+        "copy_integrity": "pass",
+        "uefi_boot": "pass",
+        "secure_boot_without_enrollment": "blocked",
+        "boot_with_secure_boot_disabled": "pass",
+        "root_shell": "pass",
+        "nvme_detection": "pass",
+        "filesystem_detection": "pass",
+        "recovery_operations": "pending"
+      }
+    }
+  ]
+}
