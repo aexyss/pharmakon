@@ -70,6 +70,10 @@ PHARMAKON/
 └── README.md
 ```
 
+## Storage and recovery protocols
+
+The [protocol index](docs/protocols/protocol-index.md) links to manual procedures in Spanish, anonymized test observations and proposed helper designs. Each entry describes its validation scope.
+
 ## Getting started
 
 The initial deployment process is manual.
